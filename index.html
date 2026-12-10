@@ -6,35 +6,78 @@
 <title>株式会社プリート | 内装・外構・清掃</title>
 <meta name="description" content="株式会社プリートは、内装・外構・清掃のお仕事をしている会社です。">
 <style>
-  :root{--ink:#24313a;--sub:#5d6b75;--main:#2f7f8f;--soft:#eef6f7;--line:#d9e4e7;--bg:#ffffff;}
+  :root{--ai:#15253f;--deep:#0f1b2e;--gold:#a88a55;--pale:#cdb68a;--paper:#f4f4f2;--sumi:#1e1f22;--gray:#5f6670;}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px}
-  .wrap{max-width:640px;margin:0 auto;padding:0 20px}
-  header.top{padding:14px 0;border-bottom:1px solid var(--line);font-weight:700;letter-spacing:.08em;color:var(--main)}
-  .hero{background:linear-gradient(180deg,var(--soft),#fff);padding:56px 0 48px;text-align:center}
-  .hero h1{margin:0 0 8px;font-size:30px;letter-spacing:.06em}
-  .hero .tag{margin:0 0 20px;color:var(--main);font-weight:700}
-  .hero p{margin:0 auto 28px;color:var(--sub)}
-  .btn{display:inline-block;padding:14px 32px;border-radius:999px;background:var(--main);color:#fff;text-decoration:none;font-weight:700}
-  section{padding:48px 0;border-top:1px solid var(--line)}
-  h2{margin:0 0 20px;font-size:22px;color:var(--main);padding-left:10px;border-left:5px solid var(--main)}
-  h2.mt{margin-top:36px}
-  h3{margin:0 0 6px;font-size:18px}
-  .card{background:var(--soft);border-radius:14px;padding:20px;margin-bottom:16px}
-  .card p{margin:0 0 6px;color:var(--sub)}
-  .note{font-size:13px;color:var(--sub)}
-  ol.flow{margin:0;padding-left:1.6em}
-  ol.flow li{padding:12px 14px;margin-bottom:12px;border:1px solid var(--line);border-radius:12px}
-  dl{margin:0;border-top:1px solid var(--line)}
-  dl div{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-  dt{flex:0 0 7em;font-weight:700;color:var(--sub)}
+  body{margin:0;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;color:var(--sumi);background:var(--paper);line-height:1.9;font-size:16px}
+  .mincho{font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header.top{background:var(--deep);color:var(--pale);padding:14px 0;font-weight:700;letter-spacing:.2em}
+
+  .hero{background:var(--ai);color:var(--paper);padding:56px 0 48px}
+  .hero-grid{display:flex;flex-direction:row;gap:32px;align-items:center;justify-content:space-between}
+  .hero-text{flex:1 1 0;min-width:0}
+  .hero-side{flex:0 0 auto;display:flex;justify-content:flex-end;align-items:flex-start}
+  .vtitle{writing-mode:vertical-rl;margin:0;font-size:48px;letter-spacing:.2em;line-height:1.5;color:var(--paper);font-weight:600}
+  .hero h1{margin:0 0 8px;font-size:28px;letter-spacing:.1em;font-weight:600;color:var(--pale)}
+  .hero .tag{margin:0 0 16px;color:var(--pale);font-weight:700}
+  .hero p.lead{margin:0 0 28px;color:var(--paper);max-width:34em}
+  .goldline{height:1px;width:100%;background:var(--gold);margin:0 0 28px;transform-origin:left center;animation:draw 1.6s ease-out 1}
+  @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .btn{display:inline-block;padding:14px 36px;background:var(--gold);color:var(--deep);text-decoration:none;font-weight:700;letter-spacing:.08em}
+
+  section{padding:56px 0}
+  h2{margin:0 0 24px;font-size:24px;font-weight:600;color:var(--ai);letter-spacing:.12em}
+  h2.mt{margin-top:48px}
+  .note{font-size:13px;color:var(--gray)}
+
+  .svc{display:grid;grid-template-columns:minmax(0,1fr);row-gap:12px;padding:28px 0;border-top:1px solid var(--pale)}
+  .svc:last-of-type{border-bottom:1px solid var(--pale)}
+  .svc h3{margin:0;font-size:72px;font-weight:600;color:var(--ai);letter-spacing:.12em;line-height:1.25}
+  .svc p{margin:0;color:var(--sumi)}
+
+  #legame{background:var(--deep);color:var(--paper)}
+  #legame h2{color:var(--pale)}
+  #legame p{margin:0 0 8px}
+  #legame .note{color:var(--pale)}
+
+  ol.flow{margin:0;padding-left:0;list-style:none}
+  ol.flow li{padding:14px 0;border-bottom:1px solid var(--pale);display:list-item;list-style:decimal-leading-zero inside;color:var(--sumi)}
+  ol.flow li::marker{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--gold);font-weight:700}
+
+  dl{margin:0;border-top:1px solid var(--gold)}
+  dl div{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--pale)}
+  dt{flex:0 0 7em;font-weight:700;color:var(--gray)}
   dd{margin:0}
-  .contact .btn{display:block;text-align:center;margin-bottom:14px}
-  footer{padding:28px 0;text-align:center;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
-  .policy h3{margin-top:22px;font-size:16px}
-  .policy p,.policy li{font-size:14px;color:var(--sub);margin:0 0 8px}
+
+  .contact{background:var(--ai);color:var(--paper)}
+  .contact h2{color:var(--pale)}
+  .contact .tel{font-size:38px;color:var(--paper);letter-spacing:.08em;font-weight:600}
+  .contact .note{color:var(--pale)}
+  .contact .btn{display:block;text-align:center;margin:18px 0 18px}
+
+  .policy h3{margin:22px 0 6px;font-size:16px;color:var(--ai)}
+  .policy p,.policy li{font-size:14px;color:var(--gray);margin:0 0 8px}
   .policy ul{margin:0 0 8px;padding-left:1.4em}
+  footer{padding:28px 0;text-align:center;font-size:13px;color:var(--pale);background:var(--deep)}
+
+  @media (max-width:640px){
+    .hero{padding:40px 0 36px}
+    .hero-grid{gap:16px}
+    .vtitle{font-size:32px}
+    .hero .btn{padding:14px 16px;letter-spacing:.04em}
+    .svc h3{font-size:64px}
+    .contact .tel{font-size:30px}
+  }
+  @media (max-width:420px){
+    .hero h1{font-size:22px;letter-spacing:.04em}
+    .hero .tag{font-size:14px;letter-spacing:0}
+    .hero .btn{display:block;text-align:center;padding:14px 8px;letter-spacing:0}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .goldline{animation:none}
+    html{scroll-behavior:auto}
+  }
 </style>
 </head>
 <body>
@@ -43,26 +86,34 @@
 
 <div class="hero">
   <div class="wrap">
-    <h1>株式会社プリート</h1>
-    <p class="tag">内装・外構・清掃の会社です</p>
-    <p>住まいやお店の空間を、ていねいに整えるお手伝いをしています。ご相談だけでも、どうぞお気軽にお声がけください。</p>
-    <a class="btn" href="#contact">お問い合わせはこちら</a>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1 class="mincho">株式会社プリート</h1>
+        <p class="tag">内装・外構・清掃の会社です</p>
+        <p class="lead">住まいやお店の空間を、ていねいに整えるお手伝いをしています。ご相談だけでも、どうぞお気軽にお声がけください。</p>
+        <div class="goldline"></div>
+        <a class="btn" href="#contact">お問い合わせはこちら</a>
+      </div>
+      <div class="hero-side">
+        <p class="vtitle mincho">未来を、<br>共に創る</p>
+      </div>
+    </div>
   </div>
 </div>
 
 <section id="services">
   <div class="wrap">
-    <h2>できること</h2>
-    <div class="card">
-      <h3>内装</h3>
+    <h2 class="mincho">できること</h2>
+    <div class="svc">
+      <h3 class="mincho">内装</h3>
       <p>内装の工事や、空間の雰囲気づくりについてのご相談に応じます。壁紙や床の張り替え、棚の取り付けなど、小さな工事からご相談ください。</p>
     </div>
-    <div class="card">
-      <h3>外構</h3>
+    <div class="svc">
+      <h3 class="mincho">外構</h3>
       <p>建物の外まわりの工事についてのご相談に応じます。門まわりやフェンス、駐車場まわりなど。</p>
     </div>
-    <div class="card">
-      <h3>清掃</h3>
+    <div class="svc">
+      <h3 class="mincho">清掃</h3>
       <p>きれいな状態を保つためのお手伝いをします。ご家庭のハウスクリーニング、エアコンの清掃、空室の清掃、お店や事務所の定期清掃、お引っ越し前後の清掃などに対応します。</p>
     </div>
   </div>
@@ -70,24 +121,22 @@
 
 <section id="legame">
   <div class="wrap">
-    <h2>Legame(レガーメ)</h2>
-    <div class="card">
-      <p>株式会社プリートが営むお店です。</p>
-      <p>18歳未満の方はご入店いただけません。</p>
-      <p>20歳未満の方にはお酒をお出ししません。</p>
-      <p class="note">住所: 広島県広島市佐伯区五日市中央5-19-7 シャンティ西村3F</p>
-      <p class="note">営業時間: 20:00～1:00　定休日: 月曜日</p>
-    </div>
+    <h2 class="mincho">Legame(レガーメ)</h2>
+    <p>株式会社プリートが営むお店です。</p>
+    <p>18歳未満の方はご入店いただけません。</p>
+    <p>20歳未満の方にはお酒をお出ししません。</p>
+    <p class="note">住所: 広島県広島市佐伯区五日市中央5-19-7 シャンティ西村3F</p>
+    <p class="note">営業時間: 20:00～1:00　定休日: 月曜日</p>
   </div>
 </section>
 
 <section id="area">
   <div class="wrap">
-    <h2>対応する地域</h2>
+    <h2 class="mincho">対応する地域</h2>
     <p>広島市内を中心に、広島県内の各地に対応します。</p>
     <p class="note">県外の方も、ご相談ください。</p>
 
-    <h2 class="mt">ご依頼の流れ</h2>
+    <h2 class="mincho mt">ご依頼の流れ</h2>
     <p class="note">内装・外構の工事も清掃も、同じ流れで進めます。</p>
     <ol class="flow">
       <li><strong>お問い合わせ</strong><br>お電話かフォームからご連絡ください。</li>
@@ -101,7 +150,7 @@
 
 <section id="company">
   <div class="wrap">
-    <h2>会社概要</h2>
+    <h2 class="mincho">会社概要</h2>
     <dl>
       <div><dt>会社名</dt><dd>株式会社プリート</dd></div>
       <div><dt>代表者</dt><dd>古川 誠</dd></div>
@@ -115,9 +164,9 @@
 
 <section id="contact" class="contact">
   <div class="wrap">
-    <h2>お問い合わせ</h2>
+    <h2 class="mincho">お問い合わせ</h2>
     <p>ご相談は、お電話とお問い合わせフォームで受け付けています。</p>
-    <p>お電話: 082-554-4565<br><span class="note">不在のときは、お問い合わせフォームからご連絡ください。</span></p>
+    <p>お電話: <span class="tel mincho">082-554-4565</span><br><span class="note">不在のときは、お問い合わせフォームからご連絡ください。</span></p>
     <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd7zMHBzRRF6YxtxqeDM1kOS8Pm1GEVp7jBlWiZhHUzJotH_Q/viewform">フォームで問い合わせる</a>
     <p class="note">お預かりした個人情報の扱いは、下の「プライバシーポリシー」をご覧ください。</p>
   </div>
@@ -125,7 +174,7 @@
 
 <section id="privacy" class="policy">
   <div class="wrap">
-    <h2>プライバシーポリシー</h2>
+    <h2 class="mincho">プライバシーポリシー</h2>
     <p>株式会社プリート(以下「当社」)は、このページからのお問い合わせと、内装・外構・清掃のご依頼でお預かりする個人情報を、次のとおり扱います。</p>
 
     <h3>事業者</h3>
